@@ -1,75 +1,65 @@
-# React + TypeScript + Vite
+# Lena Semmler — Digital Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A portfolio of my work in interaction design, visual communication, and photography. It includes my professional experience, contact details, and four project pages: Cheetah, Aesthetic Shot, Passion Shot, and Headshot.
 
-Currently, two official plugins are available:
+**Live site:** [lenasmlr.github.io/portfolio-page](https://lenasmlr.github.io/portfolio-page/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Play the Cheetah advert on its project page.
+- Enlarge photographs and view their camera settings on the photography pages.
+- Open and close the navigation menu on mobile.
+- Download my CV as a PDF from the Experience page.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+- **React and TypeScript** for the interface and reusable components
+- **Vite** for local development and production builds
+- **React Router** for navigation, using hash-based URLs on GitHub Pages
+- **CSS** for styling, responsive layouts, and motion
+- **Lucide React** for the camera settings icons
+- **GitHub Pages** for hosting and **GoatCounter** for visitor analytics
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Run locally
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+With Node.js and npm installed, run these commands from the project folder:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```sh
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Open the local URL shown in the terminal.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Build and preview
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```sh
+npm run build
+npm run preview
 ```
+
+The build checks the TypeScript code and generates the production files in `dist/`. The preview server lets you check the built version locally. Open the URL printed in the terminal.
+
+## Publish to GitHub Pages
+
+From the project folder, run:
+
+```sh
+npm run deploy
+```
+
+This command starts the deployment manually. The `predeploy` script runs the build first, then the deployment script publishes `dist/` to the `gh-pages` branch. The source code lives on `main`.
+
+## Project structure
+
+| Path | Purpose |
+| --- | --- |
+| `src/App.tsx` | Page routes, shared navigation, and footer |
+| `src/pages/` | Main pages and individual project pages |
+| `src/components/` | Reusable components, including `MobileNav`, `PhotoViewer`, and `PhotoSpecs` |
+| `src/App.css` | Layout, typography, and styles for individual pages and components |
+| `src/index.css` | Global styles |
+| `src/assets/` | Images and graphics imported by components |
+| `public/` | Static files served directly, including project photos |
+| `index.html` | HTML entry point and GoatCounter script |
+| `package.json` | Project dependencies and commands for development, building, and deployment |

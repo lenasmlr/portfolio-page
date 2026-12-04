@@ -35,7 +35,7 @@ export default function Skills() {
               <p className="experience-date">6 months</p>
               <div>
                 <h3>Design Intern</h3>
-                <p>REINGOLD · Nuremberg, Germany</p>
+                <p>REINGOLD | Nuremberg, Germany</p>
                 <ul>
                   <li>
                     Worked on visual identity, web and screen design, print
@@ -57,15 +57,15 @@ export default function Skills() {
               <p className="experience-date">2026–present</p>
               <div>
                 <h3>MSc Interaction and Experience Design</h3>
-                <p>University of Limerick · Ireland</p>
+                <p>University of Limerick, Ireland</p>
               </div>
             </article>
 
             <article className="experience-entry">
-              <p className="experience-date">2024</p>
+              <p className="experience-date">2020-2024</p>
               <div>
                 <h3>BA Communication Design</h3>
-                <p>Hof University of Applied Sciences · Germany</p>
+                <p>Hof University of Applied Sciences, Germany</p>
                 <p>Specialised in UX design.</p>
               </div>
             </article>

@@ -12,7 +12,7 @@ export default function Contact() {
 
       <div className="existing-class contact-socials">        
         <a
-          href="www.linkedin.com/in/lena-semmler-96261623a"
+          href="https://www.linkedin.com/in/lena-semmler-96261623a"
           className="contact-social-link"
         >
           <span>LinkedIn</span>

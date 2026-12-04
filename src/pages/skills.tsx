@@ -1,42 +1,77 @@
-function Skills() {
+export default function Skills() {
   return (
-    <section id="skills" className="skills-page">
-      <div className="skills-content">
-        <h1>EXPERIENCE</h1> 
+    <div className="skills-page">
+      <h1>Experience</h1>
 
-        <p className="skills-introduction">
-          A short introduction about my experiences and the tools
-          I use will appear here.
-        </p>
+      <div className="experience-content">
 
-        {/* Skill names and descriptions */}
-        <dl className="skills-list">
-          <div className="skill-row">
-            <dt>MSc Interaction and Experience Design 2027</dt>
-            <dd>University of Limerick, Ireland</dd>
-          </div>
+        <a
+  className="cv-download-button"
+  href={`${import.meta.env.BASE_URL}Lena-Semmler-CV.pdf`}
+  download="Lena-Semmler-CV.pdf"
+>
+  Download CV <span aria-hidden="true">↓</span>
+</a>
 
-          <div className="skill-row">
-            <dt>Bachelor of Arts 2024</dt>
-            <dd>University of Applied Sciences Hof, Germany</dd>
-          </div>
+        <div className="experience-columns">
+          <section className="experience-section">
+            <h2>PROFESSIONAL EXPERIENCE</h2>
 
-          <div className="skill-row">
-            <dt>Internship</dt>
-            <dd>Agentur Reingold, Nuremberg</dd>
-          </div>
+            <article className="experience-entry">
+              <p className="experience-date">2024–present</p>
+              <div>
+                <h3>Freelance Designer</h3>
 
-          <div className="skill-row">
-            <dt>Experience 4</dt>
-            <dd>A short description of this skill.</dd>
-          </div>
+              <ul>
+              <li>Designed admission tickets and other printed materials for events.</li>
+              <li>Created custom graphics and illustrations for a local scout group.</li>
+              <li>Developed branded merchandise for business clients.</li>
+              </ul>
 
-        </dl>
+              </div>
+            </article>
+
+            <article className="experience-entry">
+              <p className="experience-date">6 months</p>
+              <div>
+                <h3>Design Intern</h3>
+                <p>REINGOLD · Nuremberg, Germany</p>
+                <ul>
+                  <li>
+                    Worked on visual identity, web and screen design, print
+                    materials, and illustration.
+                  </li>
+                  <li>
+                    Contributed to the Ahap.construction rebrand and the
+                    Goethe-Institut’s “Mein Weg nach Deutschland” project.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </section>
+
+          <section className="experience-section">
+            <h2>EDUCATION</h2>
+
+            <article className="experience-entry">
+              <p className="experience-date">2026–present</p>
+              <div>
+                <h3>MSc Interaction and Experience Design</h3>
+                <p>University of Limerick · Ireland</p>
+              </div>
+            </article>
+
+            <article className="experience-entry">
+              <p className="experience-date">2024</p>
+              <div>
+                <h3>BA Communication Design</h3>
+                <p>Hof University of Applied Sciences · Germany</p>
+                <p>Specialised in UX design.</p>
+              </div>
+            </article>
+          </section>
+        </div>
       </div>
-
-      {/* The right column is intentionally left empty */}
-    </section>
+    </div>
   );
 }
-
-export default Skills;

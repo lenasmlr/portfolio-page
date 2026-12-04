@@ -1,30 +1,25 @@
+import { Link } from 'react-router';
+import portrait from '../assets/profilepic.jpg';
 
-function Home() {
+export default function Home() {
   return (
-    <>
-      {/* Home introduction */}
-      <section id="home" className="hero">
-        <h1>
-          LENA
-          <br />
-          SEMMLER
-        </h1>
-      
-      
-      {/* Introduction*/}
-      <div className='hero-bottom'>
-        <p className="hero-introduction">
-          I’m a designer specialising in UX and Interaction Design.
-          <br />
-          I create thoughtful digital experiences that are easy to use
-          and visually engaging.
-        </p>
-        </div>
-      </section>
+    <section className="editorial-home" aria-labelledby="home-name">
+      <div className="editorial-home__hero">
+        {/* Decorative portrait; your name is already in the heading. */}
+        <img className="editorial-home__portrait" src={portrait} alt="" />
 
-    </>
-    
+        <h1 id="home-name" className="editorial-home__name">
+          <span>Lena</span>
+          <span>Semmler</span>
+        </h1>
+      </div>
+
+      <p className="editorial-home__role">UX &amp; Interaction Designer</p>
+
+      <Link to="/projects" className="editorial-home__link">
+        <span>View my work</span>
+        <span aria-hidden="true">→</span>
+      </Link>
+    </section>
   );
 }
-
-export default Home;

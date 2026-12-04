@@ -107,3 +107,8 @@ select {
 button {
   cursor: pointer;
 }
+
+html {
+  /* Reserve scrollbar space so pages don't shift sideways */
+  scrollbar-gutter: stable;
+}

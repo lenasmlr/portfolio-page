@@ -1,41 +1,32 @@
+const email = 'lena.semmler.par@gmail.com';
 
-function Contact() {
-
+export default function Contact() {
   return (
-    <section id="contact" className="contact-page">
+    <section className="contact-page">
       <h1>Get in touch</h1>
 
-      {/*Email Link*/}
-      <div>
-          <a
-        href="mailto:lena.semmler.par@gmail.com"
-        className="contact-email"
-      >
-        lena.semmler.par@gmail.com
+      <a className="contact-email" href={`mailto:${email}`}>
+        {email.toUpperCase()}
+        <span className="contact-email-arrow" aria-hidden="true">↗</span>
       </a>
 
-      </div>
-
-      {/* Links at the bottom left */}
-      <div className="contact-links">
+      <div className="existing-class contact-socials">        
         <a
-          href="https://www.linkedin.com/in/lena-semmler-96261623a"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="www.linkedin.com/in/lena-semmler-96261623a"
+          className="contact-social-link"
         >
-          LinkedIn
+          <span>LinkedIn</span>
+          <span aria-hidden="true">↗</span>
         </a>
 
         <a
           href="https://www.behance.net/lenasemmler"
-          target="_blank"
-          rel="noopener noreferrer"
+          className="contact-social-link"
         >
-          Behance
+          <span>Behance</span>
+          <span aria-hidden="true">↗</span>
         </a>
       </div>
     </section>
   );
 }
-
-export default Contact;

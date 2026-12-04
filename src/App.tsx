@@ -1,3 +1,4 @@
+import Photography from './pages/photography';
 import { useEffect } from 'react';
 import {
   HashRouter,
@@ -67,6 +68,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/home" element={<Home />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/projects/photography" element={<Photography />} />
           <Route path="/projects/project-1" element={<Project1 />} />
           <Route path="/projects/aesthetic-shot" element={<AestheticShot />} />
           <Route path="/projects/passion-shot" element={<PassionShot />} />

@@ -1592,3 +1592,48 @@ footer {
   align-items: center;
   justify-content: space-between;
 }
+
+/* All three photography entries use the same size and spacing for
+   Concept and Composition, Lighting, Camera Settings, and Editing. */
+.cheetah-page section:is(
+  [aria-labelledby="aesthetic-shot-title"],
+  [aria-labelledby="passion-shot-title"],
+  [aria-labelledby="headshot-title"]
+) .cheetah-group-block > :is(h3, h4) {
+  font-size: var(--type-subheading);
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 0.75rem;
+}
+
+/* Add breathing room when a new heading follows a paragraph. */
+.cheetah-page section:is(
+  [aria-labelledby="aesthetic-shot-title"],
+  [aria-labelledby="passion-shot-title"],
+  [aria-labelledby="headshot-title"]
+) .cheetah-group-block > p + :is(h3, h4) {
+  margin-top: 1.5rem;
+}
+
+/* On desktop, extend the swan preview down to the bottom of the
+   Concept and Composition card. On mobile it keeps its natural shape. */
+@media (min-width: 761px) {
+  section[aria-labelledby="aesthetic-shot-title"] .photo-feature__image {
+    position: relative;
+    align-self: stretch;
+  }
+
+  section[aria-labelledby="aesthetic-shot-title"] .photo-viewer-trigger {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+  }
+
+  section[aria-labelledby="aesthetic-shot-title"] .photo-viewer-trigger > img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: 40% center;
+  }
+}
